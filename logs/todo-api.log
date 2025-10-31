@@ -1,0 +1,18 @@
+[entrypoint] 2025-10-31T13:41:18Z - Démarrage de todo-api
+{"timestamp":"2025-10-31 13:41:21,578","level":"INFO","logger":"uvicorn.error","message":"Started server process [1]"}
+{"timestamp":"2025-10-31 13:41:21,578","level":"INFO","logger":"uvicorn.error","message":"Waiting for application startup."}
+{"timestamp":"2025-10-31 13:41:21,578","level":"INFO","logger":"uvicorn.error","message":"Application startup complete."}
+{"timestamp":"2025-10-31 13:41:21,597","level":"INFO","logger":"uvicorn.error","message":"Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)"}
+{"timestamp":"2025-10-31 13:41:31,947","level":"INFO","logger":"uvicorn.access","message":"172.17.0.1:59216 - "GET /health HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 13:41:32,393","level":"INFO","logger":"uvicorn.access","message":"172.17.0.1:59218 - "POST /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 13:41:47,904","level":"INFO","logger":"uvicorn.access","message":"172.17.0.1:53624 - "GET /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 13:42:37,845","level":"INFO","logger":"uvicorn.error","message":"Shutting down"}
+{"timestamp":"2025-10-31 13:42:37,985","level":"INFO","logger":"uvicorn.error","message":"Waiting for application shutdown."}
+{"timestamp":"2025-10-31 13:42:37,986","level":"INFO","logger":"uvicorn.error","message":"Application shutdown complete."}
+{"timestamp":"2025-10-31 13:42:37,986","level":"INFO","logger":"uvicorn.error","message":"Finished server process [1]"}
+[entrypoint] 2025-10-31T13:42:43Z - Démarrage de todo-api
+{"timestamp":"2025-10-31 13:42:45,622","level":"INFO","logger":"uvicorn.error","message":"Started server process [1]"}
+{"timestamp":"2025-10-31 13:42:45,622","level":"INFO","logger":"uvicorn.error","message":"Waiting for application startup."}
+{"timestamp":"2025-10-31 13:42:45,623","level":"INFO","logger":"uvicorn.error","message":"Application startup complete."}
+{"timestamp":"2025-10-31 13:42:45,634","level":"INFO","logger":"uvicorn.error","message":"Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)"}
+{"timestamp":"2025-10-31 13:42:49,692","level":"INFO","logger":"uvicorn.access","message":"172.17.0.1:40650 - "GET /todos HTTP/1.1" 200"}
